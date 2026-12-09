@@ -7,7 +7,10 @@ exactly one line to entry.txt: a direction (ETH falls), the single catalyst
 invalidation level (ETH closing above $1,467.20 proves the call wrong).
 
 The output is fully deterministic: the same line is written on every run,
-with no network access, no randomness, and no input files.
+with no network access, no randomness, and no input files. Note the
+invalidation price is written $1,467.20, where the decimal point belongs to
+the price itself and is not a sentence separator, so the text stays two
+sentences.
 """
 
 import argparse
